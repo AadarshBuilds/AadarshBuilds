@@ -9,14 +9,14 @@ BCA student learning C programming and building a strong foundation in problem-s
 
 ## Featured project
 
-- [C Programming Journey](https://github.com/AADARSH02-BCA/C-Programming-Journey) — C exercises covering fundamentals, conditions, loops, and number problems.
+- [C Programming Journey](https://github.com/AadarshBuilds/C-Programming-Journey) — C exercises covering fundamentals, conditions, loops, and number problems.
 
 ## GitHub stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=AADARSH02-BCA&show_icons=true&theme=default&hide_border=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=AadarshBuilds&show_icons=true&theme=default&hide_border=true)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AADARSH02-BCA&layout=compact&theme=default&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AadarshBuilds&layout=compact&theme=default&hide_border=true)
 
 ## Connect
 
-[GitHub](https://github.com/AADARSH02-BCA)
+[GitHub](https://github.com/AadarshBuilds)
